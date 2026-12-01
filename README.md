@@ -1,5 +1,7 @@
 # Star Trek: Birth of the Federation – multiplayer fix
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/mfgakilae)
+
 Long multiplayer games of *Star Trek: Birth of the Federation* (MicroProse, 1999) tend to die late:
 after many turns the game stops with **"A synchronization error has occurred. The multiplayer game
 cannot continue in its current state."** or a player is shown as **"Disconnected"**. The bug was never
